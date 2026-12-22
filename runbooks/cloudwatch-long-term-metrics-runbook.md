@@ -11,7 +11,7 @@ CloudWatch's metric retention is tiered, and resolution degrades **before**
 data disappears:
 - 1-minute datapoints: kept 15 days
 - 5-minute datapoints (auto-aggregated): kept 63 days
-- 1-hour datapoints (further aggregated): kept 455 days (~15 months)
+- 1-hour datapoints (further aggregated): kept 455 days (~15 months),---delete
 - After 455 days: **gone permanently**, at any resolution
 
 Two consequences that matter operationally:
